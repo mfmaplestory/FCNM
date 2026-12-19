@@ -5,6 +5,7 @@ This repository contains MATLAB scripts and data for mapping functional connecti
 
 ## Repository Structure
 * `extra/`: Contains supplemental code and data necessary for running the main scripts.
+* [`publication_data/Auditory verbal hallucinations/`](publication_data/Auditory%20verbal%20hallucinations/): Coordinate tables, masks, and network probability maps for the state and trait analyses in Mo et al. (2024).
 * `FCNM.m`: Main script for processing data and generating network probability maps from Excel coordinates.
 * `FCNM_Random_validation.m`: Script to validate that the network mappings are not random.
 * `ROI_FC_fwe__fdr_parfor.m`: Supplementary script for optimized parallel processing of existing ROIs for whole-brain functional connectivity analysis.
