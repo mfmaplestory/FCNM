@@ -59,9 +59,6 @@ results/
     └── ...
 ```
 
-## Publications
-* Mo, Fan et al. "Network Localization of State and Trait of Auditory Verbal Hallucinations in Schizophrenia." Schizophrenia bulletin, sbae020. 24 Feb. 2024, doi:10.1093/schbul/sbae020
+## Publication
 
-* Cheng, Yan et al. "Brain network localization of gray matter atrophy, neurocognitive and social cognitive dysfunction in schizophrenia." Biological psychiatry, S0006-3223(24)01489-6. 3 Aug. 2024, doi:10.1016/j.biopsych.2024.07.021
-
-* Yao, Shanwen et al. "Network localization of genetic risk for schizophrenia and bipolar disorder."
+Mo, F. et al. [Network Localization of State and Trait of Auditory Verbal Hallucinations in Schizophrenia](https://doi.org/10.1093/schbul/sbae020). *Schizophrenia Bulletin* **50**(6), 1326–1336 (2024).
