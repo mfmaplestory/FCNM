@@ -5,7 +5,6 @@ This repository contains MATLAB scripts and data for mapping functional connecti
 
 ## Repository Structure
 * `extra/`: Contains supplemental code and data necessary for running the main scripts.
-* `publication_data/`: Contains partial intermediate and result data from the published articles.
 * `FCNM.m`: Main script for processing data and generating network probability maps from Excel coordinates.
 * `FCNM_Random_validation.m`: Script to validate that the network mappings are not random.
 * `ROI_FC_fwe__fdr_parfor.m`: Supplementary script for optimized parallel processing of existing ROIs for whole-brain functional connectivity analysis.
